@@ -1,5 +1,5 @@
 
-# What is the invertible layer
+# 1. What is the invertible layer
 
 Invertible layer is the component of the Flow-based Model.
 
